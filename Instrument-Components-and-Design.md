@@ -10,19 +10,19 @@ The instrument is comprised of
 * Optical rail on a motorized goniometric swing arm
 * LR in a motorized rotation mount
 * LP
-* 16-bit CMOS camera
+* 16-bit monochrome CMOS camera
 
 (3) and (4) form the Polarization State Generator (PSG); (7) and (8) form the Polarization State Analyzer (PSA)
 
-### Removable Retarders
-The Stepper Polarimeter has a pair of visible spectrum retarders and near infrared spectrum retarders. “VIS” is written on the visible pair while “NIR” is written on the near infrared pair. The generator and analyzer of each set are labeled. The wave-plates are polyoctahedral silsesquioxanes (POSS) true zero-order quartz retarders. The retarder case is usually kept on the shelf above the Stepper Polarimeter Camera.
+### Polarization State Generator
+The LED bank consists of four different kinds of LEDs corresponding to the four operating wavelengths: 662 nm (red), 524 nm (green), 451 nm (blue), and 947 nm (IR). The red LEDs are the brightest and have the largest spectral width. The IR LEDs are not currently used due to poor calibration quality in this waveband. Following the LED bank are several sheets of paper which produce diffuse illumination and make the irradiance more uniform.  
 
-The generator retarder (“GEN”) should be attached to the motor closer to the monochromator source. The analyzer retarder (“ANA”) should be attached to the motor closer to the camera.  When attaching the retarders, make sure the tick marks on the retarder mounts line up with the tick marks on the motor mounts when looking at the retarder face-on.
+To generate polarized illumination, the LP transmits only linear polarization. The LR then converts this to some elliptical state. The particular state depends on the angle between the transmission axis of the LP and the fast axis of the LR. 
 
-### Monochromator
+### Polarization State Analyzer
 Turn on the monochromator located to the right of the tent. It is the large, teal-colored box. The power switch is the green button on the front of the box. Let the monochromator warm up and stabilize for 5 minutes.  Verify the Stepper is aligned properly (often meaning: check to see if the beam is collimated).   Mount the sample in either transmission or reflection. 
 
-### Filters and Intensity Regulation
+### Sample Stage and Camera Arm
 To ensure proper calculations in the Mueller Matrix, the images taken by the Stepper cannot be saturated. Saturation occurs when the maximum number on the image intensity scale is above 65,536.  The maximum intensity will change as the Stepper retarders iterate through different polarization states. 
 
 Ways to control intensity: 
