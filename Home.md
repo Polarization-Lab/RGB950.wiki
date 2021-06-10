@@ -4,7 +4,7 @@
 <br/>
 This document describes operation of the Axometrics RGB950 polarimeter located in Meinel 767. This document is broken into 5 sections
 
-1. [Instrument Components and Design](https://github.com/qjarecki/RGB950/wiki/Instrument-Components-and-Design)  <br/>
+1. [Instrument Components and Design](https://github.com/Polarization-Lab/RGB950/wiki/Instrument-Components-and-Design)  <br/>
 2. Instrument Operation <br/>
 3. File Structure and I/O<br/>
 4. Calibration<br/>
