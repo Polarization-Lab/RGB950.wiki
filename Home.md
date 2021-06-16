@@ -11,5 +11,8 @@ This document describes operation of the Axometrics RGB950 polarimeter located i
 5. Polarimetric Data Analysis<br/>
 
 ## Instrument Overview
+<p align="center">
+  <img src="https://github.com/Polarization-Lab/RGB950/blob/main/wiki_images/rgb950.jpg" width="500">
+</p>
 The RGB950 is a Mueller Matrix imaging polarimeter. To reconstruct the Mueller matrix of a sample the Stepper Polarimeter measures a sequence of 40 images at varying polarization state generator (PSG) and polarization state analyzer (PSA) configurations. These 40 measurements set up a system of linear equations that relate the measured flux to the Mueller matrix elements. This linear system is called the polarimetric measurement equation. 
 
