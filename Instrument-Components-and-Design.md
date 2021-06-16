@@ -20,7 +20,7 @@ The LED bank consists of four different kinds of LEDs corresponding to the four 
 To generate polarized illumination, the LP transmits only linear polarization. The LR then converts this to some elliptical state. The particular state depends on the angle between the transmission axis of the LP and the fast axis of the LR. 
 
 ### Polarization State Analyzer
-
+Light scattered off of the sample is collected by the camera lens and then passes through the second rotating LR in order to rotate the polarization state. The light then transmits through the second LP and onto the detector. The combination of the rotating LR and LP changes the polarization state which the PSA is most sensitive to.
 
 ### Sample Stage and Camera Arm
-
+To measure off-specular scattering geometries, the sample stage and camera are able to rotate. The angle of incidence and angle of capture are referenced from the axis of the light source. In the control software, the stage rotation is referred to as "rotation" and the arm rotation is referred to as "tilt."
