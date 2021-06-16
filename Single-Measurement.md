@@ -8,14 +8,14 @@ Mount the sample so that its face is centered and above the axis of rotation of 
 
 ## Measurement Settings
 ### AxoStep Viewer Settings
-In the AxoStep Viewer window choose the wavelength, number of images to average, rotation (stage) angle, and tilt (arm) angle. Once the settigns are chosen, hit Set AxoStep.
-* Wavelength: 
+In the AxoStep Viewer window choose the wavelength, number of images to average, rotation (stage) angle, and tilt (arm) angle. Once the settings are chosen, hit Set AxoStep.
+* Wavelength
 > Allows the user to select the wavelength at which the measurement is performed. The RGB950 lightbox can produce light with a wavelength of 451 nm, 524 nm, 662 nm or 947 nm; and the polarimeter is calibrated for taking measurements using this set of wavelengths. If a different wavelength value is entered, erroneous Mueller matrix values are measured.
-* Number to Average: 
+* Number to Average
 >Allows the user to select the number of images that will be acquired at every step of retarder rotation to calculate the Mueller Matrix. The larger number provides lower noise, higher measurement repeatability and longer measurement. 1 image to average is the default setting to use. Note that the Number to Average is different from the Measurement Steps in the AxoStep Engine software. 
-* Rotation: 
+* Rotation
 >
-* Tilt: 
+* Tilt
 >
 
 ### AxoStep Engine Settings
