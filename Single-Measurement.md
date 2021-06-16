@@ -1,12 +1,32 @@
-Single measurements can be performed by setting the desired Wavelength, Number to Average, Rotation Angle (Sample holder angle), and Tilt Angle (PSA Arm angle), and pressing the Measure Once button. 
-Note: The AxoStep software was originally designed for a related product, the AxoStep Imaging Mueller Matrix Polarimeter. In the RGB950 Polarimeter, the motorized PSA arm (see Figure 6) is controlled by the Axostep software using the Tilt angle controls, and the motorized sample holder (see Figure 6) is controlled using the Rotation angle controls. See sections 3.5.2 and 3.5.3 for more details on how to use the goniometric system.
-Once the Measure Once button is pressed, the AxoStep engine will set the goniometric system to the position selected by the user and will perform a single measurement, and the Reduced Parameters are calculated. A file dialog box will appear prompting the user to save the data as a *.cmmi file. Then, a file dialog box will appear prompting the user to choose: add the measured data to the Current Image pull-down menu, or replace the images in the Current Image pull-down menu with measured data. The data will be the Current Image on the main front panel.
-The buttons used to perform a Single measurement are described below.
-Wavelength: Allows the user to select the wavelength at which the measurement is performed. The RGB950 lightbox can produce light with a wavelength of 451 nm, 524 nm, 662 nm or 947 nm; and the polarimeter is calibrated for taking measurements using this set of wavelengths. If a different wavelength value is entered, erroneous Mueller matrix values are measured.
-Number to Average: Allows the user to select the number of images that will be acquired at every step of retarder rotation to calculate the Mueller Matrix. The larger number provides lower noise, higher measurement repeatability and longer measurement.
-Note: the Number to Average is different from the Measurement Steps in the AxoStep Engine software. The Measurement Steps is the number of steps for the retarder rotation, from 0 to 360 degrees, during the Mueller matrix data acquisition. The default value of Measurement Steps is 40, which is the best value for most measurements.
-Set AxoStep button: Set the selected wavelength, sample holder angle, and PSA arm position. Each time a new wavelength is selected in the Measurement tab; this button allows the user to set the wavelength in the lightbox to adjust the camera settings before a measurement.
-Baseline button: Allows the user to perform a baseline measurement at the current wavelength. A baseline is a measurement taken without a sample. This measurement is then “subtracted” off of all subsequent measurements.
-Rotation Angle: Allows the user to set the rotation angle of the sample holder at which the measurement is performed.
-Tilt Angle: Allows the user to set the PSA arm angle at which the measurement is performed (see sections 3.5.2 and 3.5.3 for more details on how to use of the goniometric system).
-Use Current Position: The measurement is performed at current position.
+# Taking a Single Measurement
+A Single Measurement is a measurement performed for a single wavelength and a single scattering geometry. It results in one .cmmi, one .rmmd, and one .bmmi file. After the measurement is complete, the sample stage and camera arm will return to their home positions.<br/>
+
+In order to begin taking a measurement, first follow the steps in the startup page. Make sure the AxoStep Engine and AxoStep Viewer programs are running.
+
+## Sample Setup
+Mount the sample so that its face is centered and above the axis of rotation of the sample stage. 
+
+## Measurement Settings
+### AxoStep Viewer Settings
+In the AxoStep Viewer window choose the wavelength, number of images to average, rotation (stage) angle, and tilt (arm) angle. Once the settigns are chosen, hit Set AxoStep.
+* Wavelength: 
+> Allows the user to select the wavelength at which the measurement is performed. The RGB950 lightbox can produce light with a wavelength of 451 nm, 524 nm, 662 nm or 947 nm; and the polarimeter is calibrated for taking measurements using this set of wavelengths. If a different wavelength value is entered, erroneous Mueller matrix values are measured.
+* Number to Average: 
+>Allows the user to select the number of images that will be acquired at every step of retarder rotation to calculate the Mueller Matrix. The larger number provides lower noise, higher measurement repeatability and longer measurement. 1 image to average is the default setting to use. Note that the Number to Average is different from the Measurement Steps in the AxoStep Engine software. 
+* Rotation: 
+>
+* Tilt: 
+>
+
+### AxoStep Engine Settings
+Hit Settings on the AxoStep Engine window to bring up the live image feed. Set the gain and exposure time.
+* Gain
+>
+* Exposure
+>
+
+### Run Measurement Sequence
+Click Measure Once in the AxoStep Viewer window.
+
+A file dialog box will appear prompting the user to save the data as a *.cmmi file. Then, a file dialog box will appear prompting the user to choose: add the measured data to the Current Image pull-down menu, or replace the images in the Current Image pull-down menu with measured data. The data will be the Current Image on the main front panel.
+
