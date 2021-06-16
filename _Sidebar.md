@@ -4,7 +4,7 @@
  * [Instrument Startup](https://github.com/Polarization-Lab/RGB950/wiki/Instrument-Startup)<br/>
  * [Run Single Measurement](https://github.com/Polarization-Lab/RGB950/wiki/Single-Measurement)<br/>
  * [Run Measurement Scan](https://github.com/Polarization-Lab/RGB950/wiki/Measurement-Scan)<br/>
- * [Troubleshooting](https://github.com/Polarization-Lab/RGB950/wiki/Troubleshooting)<br/>
+ * Troubleshooting <br/>
 
 3. [File Structure](https://github.com/Polarization-Lab/RGB950/wiki/File-Structure) <br/>
 4. [Calibration](https://github.com/Polarization-Lab/RGB950/wiki/Calibration) <br/>
