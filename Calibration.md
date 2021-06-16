@@ -1,5 +1,6 @@
 In order to begin a calibration, first follow the steps in the startup page. Make sure the AxoStep Engine and AxoStep Viewer programs are running.
 
+# Calibration Procedure
 The RGB950 polarimeter can be calibrated by the user for use at four wavelengths: 451nm, 524nm, 662nm, and 947nm. The procedure is as follows:
 1. Remove the camera from the rail.
 > It may be easier to unplug the camera, remove it from the rail, then plug it back in BEFORE turning on the polarimeter.
