@@ -6,6 +6,6 @@
  * [Run Measurement Scan](https://github.com/Polarization-Lab/RGB950/wiki/Measurement-Scan)<br/>
  * [Troubleshooting](https://github.com/Polarization-Lab/RGB950/wiki/Troubleshooting)<br/>
 
-3. File Structure and I/O <br/>
+3. [File Structure and I/O](https://github.com/Polarization-Lab/RGB950/wiki/File-Structure) <br/>
 4. [Calibration](https://github.com/Polarization-Lab/RGB950/wiki/Calibration) <br/>
 5. Polarimetric Data Analysis <br/>
