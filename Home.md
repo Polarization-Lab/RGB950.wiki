@@ -12,5 +12,5 @@ This document describes operation of the RGB950 Large Area Imaging Polarimeter l
 6. [Other Resources](https://github.com/Polarization-Lab/RGB950/wiki/Other-Resources)<br/>
 
 ## Instrument Overview
-The RGB950 is a Mueller Matrix imaging polarimeter. To reconstruct the Mueller matrix of a sample the RGB950 Polarimeter measures a sequence of 40 images at varying polarization state generator (PSG) and polarization state analyzer (PSA) configurations. These 40 measurements set up a system of linear equations that relate the measured flux to the Mueller matrix elements. This linear system is called the polarimetric measurement equation. 
+The RGB950 is a Mueller Matrix imaging polarimeter. To reconstruct the Mueller matrix of a sample, the RGB950 measures a sequence of 40 images at varying polarization state generator (PSG) and polarization state analyzer (PSA) configurations. These 40 measurements set up a system of linear equations that relate the measured flux to the Mueller matrix elements. This linear system is called the polarimetric measurement equation. 
 
