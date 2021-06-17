@@ -9,4 +9,5 @@
 3. [File Structure](https://github.com/Polarization-Lab/RGB950/wiki/File-Structure) <br/>
 4. [Calibration](https://github.com/Polarization-Lab/RGB950/wiki/Calibration) <br/>
 5. Polarimetric Data Analysis <br/>
-6. [Other Resources](https://github.com/Polarization-Lab/RGB950/wiki/Other-Resources)
+6. [Publications](https://github.com/Polarization-Lab/RGB950/wiki/Publications)
+6. [Supporting Documentation](https://github.com/Polarization-Lab/RGB950/wiki/Supporting-Documentation)
