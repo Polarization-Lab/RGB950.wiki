@@ -2,7 +2,7 @@
 
 ![](https://github.com/kira-hart/stepper-polarimeter/blob/master/wiki_images/Full_Logo3gray.png)
 <br/>
-This document describes operation of the Large Area RGB950 Imaging Polarimeter located in Meinel 767. This document is broken into 5 sections
+This document describes operation of the RGB950 Large Area Imaging Polarimeter located in Meinel 767. This document is broken into 5 sections
 
 1. [Instrument Components and Design](https://github.com/Polarization-Lab/RGB950/wiki/Instrument-Components-and-Design)  <br/>
 2. [Instrument Operation](https://github.com/Polarization-Lab/RGB950/wiki/Instrument-Operation) <br/>
