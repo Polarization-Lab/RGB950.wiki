@@ -4,13 +4,14 @@ The instrument is comprised of
 
 * Bank of LEDs
 * Diffuser
-* Linear polarizer (LP)
+* Dichroic film linear polarizer (LP)
 * Large-aperture achromatic linear retarder (LR) in a motorized rotation mount
 * Motorized sample rotation stage
 * Optical rail on a motorized goniometric swing arm
-* LR in a motorized rotation mount
-* LP
-* 16-bit monochrome CMOS camera
+* True zero-order quartz LR in a motorized rotation mount
+* Dichroic film LP
+* Computar M0814-MP2 camera lens
+* 16-bit monochrome Photometrics Prime 95B Scientific CMOS camera
 
 (3) and (4) form the Polarization State Generator (PSG); (7) and (8) form the Polarization State Analyzer (PSA)
 <p align="center">
@@ -25,5 +26,9 @@ To generate polarized illumination, the LP transmits only linear polarization. T
 ### Polarization State Analyzer
 Light scattered off of the sample is collected by the camera lens and then passes through the second rotating LR in order to rotate the polarization state. The light then transmits through the second LP and onto the detector. The combination of the rotating LR and LP changes the polarization state which the PSA is most sensitive to.
 
+In its current configuration, the camera has a field of view of about 9 cm by 8.5 cm at the sample plane. 
+
 ### Sample Stage and Camera Arm
 To measure off-specular scattering geometries, the sample stage and camera are able to rotate. The angle of incidence and angle of capture are referenced from the axis of the light source. In the control software, the stage rotation is referred to as "rotation" and the arm rotation is referred to as "tilt."
+
+The sample stage is 68 cm from the light source aperture and 37 cm from the entrance pupil of the camera optics.
