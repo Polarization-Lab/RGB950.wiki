@@ -22,7 +22,7 @@ Hit Settings on the AxoStep Engine window to bring up the live image feed. Set t
 
 To find the appropriate camera settings, 
 1. Press Measure Once to perform a preliminary measurement. 
->This will close the live camera feed, so reopen it by clicking Settings on the AxoStep Engine window once the measurement is complete. 
+>This will close the live camera feed, so reopen it by clicking Settings on the AxoStep Engine window once the measurement is complete. Turn off the monitor and close the curtain while it is running, to limit the stray light.
 2. Navigate to the Exposure Map tab. 
 >This tab shows, per-pixel, the maximum camera count across all 40 intermediate images. Overexposed regions will show up as orange. 
 3. Move the reticle to the brightest area within the region of interest (it is ok if areas outside the region of interest are over or underexposed) and click Set Orientation. 
