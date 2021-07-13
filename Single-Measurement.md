@@ -4,7 +4,7 @@ A Single Measurement is a measurement performed for a single wavelength and a si
 In order to begin taking a measurement, first follow the steps in the startup page. Make sure the AxoStep Engine and AxoStep Viewer programs are running.
 
 ## Sample Setup
-For a flat sample, mount such that the sample's face is centered and above the axis of rotation of the sample stage. Reducing the f-number will make it easier to find the focal point in object space, but ensure that the f-number is changed back when alignment is complete.
+For a flat sample, mount such that the sample's face is centered and above the axis of rotation of the sample stage. Reducing the f-number will make it easier to find the focal point in object space, but ensure that the f-number is changed back when alignment is complete. When measuring two samples on the stage, orient them one on top of the other, not side by side.
 
 ## Measurement Settings - AxoStep Viewer
 In the AxoStep Viewer window choose the wavelength, number of images to average, rotation (stage) angle, and tilt (arm) angle. Once the settings are chosen, hit Set AxoStep.
