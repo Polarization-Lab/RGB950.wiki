@@ -3,3 +3,4 @@
 
 ## Educational Documents
 [RGB950 Polarimeter Image Sequence](https://www.overleaf.com/read/tmtvvstfbknj)
+[Pixel-wise Calculation of Scattering Geometry](https://www.overleaf.com/read/nqpqdkpgytjw)
