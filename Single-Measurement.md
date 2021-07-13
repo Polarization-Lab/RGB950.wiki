@@ -18,7 +18,7 @@ In the AxoStep Viewer window choose the wavelength, number of images to average,
 > This setting controls the angular position of the camera arm as measured from the axis of the light source. Note that the value input into the software is not the same as the physical angular position.
 
 ## Camera Settings - AxoStep Engine
-Hit Settings on the AxoStep Engine window to bring up the live image feed. Set the gain and exposure time in the software and the f-number on the camera lens.
+Hit Settings on the AxoStep Engine window to bring up the live image feed. Set the gain and exposure time in the software and the f-number on the camera lens. These should be adjusted accordinly to the allow the most light in the live image without being overexposed. 
 
 To find the appropriate camera settings, 
 1. Press Measure Once to perform a preliminary measurement. 
