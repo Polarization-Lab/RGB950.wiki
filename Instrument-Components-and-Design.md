@@ -19,7 +19,13 @@ The instrument is comprised of
 </p>
 
 ### Polarization State Generator
-The LED bank consists of four different kinds of LEDs corresponding to the four operating wavelengths: 662 nm (red), 524 nm (green), 451 nm (blue), and 947 nm (IR). The bandwidth for the red LEDs is 22.34 nm, for the green is 34.63 nm, for the blue is 19.65 nm, and the IR is 39.7 nm. The IR LEDs are not currently used due to poor calibration quality in this waveband. Following the LED bank are several sheets of paper which produce diffuse illumination and make the irradiance more uniform.  
+The LED bank consists of four different kinds of LEDs corresponding to the four operating wavelengths:
+* Red 662 nm, FWHM: 22.34 nm
+* Green 524 nm, FWHM: 34.63 nm
+* Blue 451 nm, FWHM: 19.65 nm
+* IR 947 nm, FWHM: 39.7 nm
+
+The IR LEDs are not currently used due to poor calibration quality in this waveband. Following the LED bank are several sheets of paper which produce diffuse illumination and make the irradiance more uniform.  
 
 To generate polarized illumination, the LP transmits only linear polarization. The LR then converts this to some elliptical state. The particular state depends on the angle between the transmission axis of the LP and the fast axis of the LR. 
 
