@@ -32,7 +32,7 @@ To generate polarized illumination, the LP transmits only linear polarization. T
 ### Polarization State Analyzer
 Light scattered off of the sample is collected by the camera lens and then passes through the second rotating LR in order to rotate the polarization state. The light then transmits through the second LP and onto the detector. The combination of the rotating LR and LP changes the polarization state which the PSA is most sensitive to.
 
-In its current configuration, the camera has a field of view of about 9 cm by 8.5 cm at the sample plane. 
+In its current configuration, the camera has a full field of view of about 8.5 cm at the sample plane. The sensor is 13.2 mm by 13.2 mm (18.7 mm diagonal) and the camera has a dynamic range of 50,000:1.
 
 ### Sample Stage and Camera Arm
 To measure off-specular scattering geometries, the sample stage and camera are able to rotate. The angle of incidence and angle of capture are referenced from the axis of the light source. In the control software, the stage rotation is referred to as "rotation" and the arm rotation is referred to as "tilt."
