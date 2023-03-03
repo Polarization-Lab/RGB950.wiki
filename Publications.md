@@ -2,7 +2,7 @@
 [Juan Manuel López-Téllez, Russell A. Chipman, Lisa W. Li, Scott C. McEldowney, and Matthew H. Smith, "Broadband extended source imaging Mueller-matrix polarimeter," Opt. Lett. 44, 1544-1547 (2019)](https://doi.org/10.1364/OL.44.001544)
 
 ## Publications using RGB950 Data
-[Quinn Jarecki, Meredith K. Kupinski, "Underdetermined polarimetric measurements for Mueller extrapolations," Opt. Eng. 61(12) 123104 (2022)](https://doi.org/10.1117/1.OE.61.12.123104)
+[Quinn Jarecki and Meredith K. Kupinski, "Underdetermined polarimetric measurements for Mueller extrapolations," Opt. Eng. 61(12) 123104 (2022)](https://doi.org/10.1117/1.OE.61.12.123104)
 
 [Khalid Omer and Meredith Kupinski, "Compression, interpolation, and importance sampling for polarized BRDF models," Opt. Express 30, 25734-25752 (2022)](https://doi.org/10.1364/OE.455126)
 
